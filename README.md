@@ -47,6 +47,11 @@ python tools/lint_glossary.py --all --report
 тестов. Отдельная задача CI собирает пакет и вызывает сервис в Jazzy.
 [Автопроверка лабораторной](labs/arm-kinematics/README.md) · [Сценарий CI](.github/workflows/ci.yml)
 
+**Статус проверки Jazzy на 7 декабря 2026 года.** GitHub Actions
+остановил задание до запуска runner из-за блокировки биллинга аккаунта.
+Сборка пакета ожидает проверки, выполнено **0 из 8 запросов**.
+[Протокол задания jazzy-service](https://github.com/Zlatoust361/ros2-portfolio/actions/runs/47817241451/job/146622421952)
+
 Из исходного `ros2-course-git` синхронизируются три валидатора и JSON Schema.
 Демонстрационные данные, лабораторная и разбор сбоя поддерживаются здесь.
 [Правила обновления](UPDATING.md) · [Лицензия MIT](LICENSE)
