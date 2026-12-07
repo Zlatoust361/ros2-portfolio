@@ -1,0 +1,3 @@
+# The Jazzy container executes these files directly, including bind mounts from Windows.
+*.sh text eol=lf
+labs/arm-kinematics/solution/ik_server.py text eol=lf
