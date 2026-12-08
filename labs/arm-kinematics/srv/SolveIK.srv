@@ -1,0 +1,9 @@
+# Target in the arm base frame, metres. Positive theta2 selects elbow_up.
+float64 x
+float64 y
+bool elbow_up
+---
+bool success
+string message
+# Two angles in radians on success, empty on failure.
+float64[] angles
